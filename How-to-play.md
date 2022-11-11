@@ -12,6 +12,9 @@ Some moskitoes are very small and fast (5% chance spawning). These are harder to
 The blood bar shows exactly how many blood you have.  
 The maximum is 6L and cannot be exceeded.  
 If you no longer have blood, you lose !  
+The more you survived, the more moskitoes will spawn faster.  
+If you have less than 3L of blood remaining (half of 6L), moskitoes will spawn in a group of two.  
+It will be a group of 3 if below 2L and 4 if below 1,5L !  
 ## A green bar ?
 As you can see, the green bar makes you wait before your clicks.  
 It's up to you to click at the best time.  
