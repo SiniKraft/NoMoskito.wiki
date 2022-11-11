@@ -11,6 +11,7 @@ To do so, delete the ``%LOCALAPPDATA%\Programs\NoMoskito!`` folder.
 If you do not want to install it through the installer, download the portable version and extract it.  
 Then, run NoMoskito!.exe to launch the game.  
 NOTE: The installer does not need user account control and installs for the current user only.  
+The "portable zip" and the setup are tested and run on any Windows 7 +. (both x86 or x64)
 ## Other OS and testing
 [Clone the repository locally](https://github.com/SiniKraft/NoMoskito/archive/refs/heads/master.zip).
 Install Python 3.6 (or greater) and the pip requirements.  
